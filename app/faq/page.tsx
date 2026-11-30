@@ -29,9 +29,9 @@ const faqSchema = {
 };
 
 export const metadata: Metadata = {
-  title: "Applied AI Consulting Michigan: Your Questions Answered",
+  title: "FAQ: Applied AI Consulting Michigan | Applied AI Works",
   description:
-    "Plain answers about AI consulting in Michigan for trades and service businesses. Pricing, process, and what to expect from Applied AI Works.",
+    "Real answers about working with an applied AI consulting firm in Michigan. Pricing, process, and what trades businesses can expect.",
 };
 
 const gettingStarted: FaqItem[] = [
