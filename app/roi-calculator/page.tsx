@@ -4,9 +4,9 @@ import RoiCalculator from "@/components/RoiCalculator";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "AI ROI Calculator for Business — Applied AI Works",
+  title: "ROI of AI for Small Business — See Your Numbers",
   description:
-    "Find out how much AI could save your service business. Enter your hours and wage to see annual savings and weeks to break even.",
+    "Find out the real ROI of AI for your small business. Enter your hours and hourly rate to see annual savings and your break-even point.",
 };
 
 export default function RoiCalculatorPage() {
