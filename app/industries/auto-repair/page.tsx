@@ -6,9 +6,9 @@ import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 import RelatedPosts from "@/components/RelatedPosts";
 
 export const metadata: Metadata = {
-  title: "AI Consulting for Auto Repair Shops — Applied AI Works",
+  title: "AI for Auto Repair Shops — Applied AI Works",
   description:
-    "AI consulting for auto repair shops in West Michigan. Better estimate communication, service reminders, more reviews. Start with a $1,500 AI Audit.",
+    "Applied AI Works helps auto repair shops in West Michigan write better estimates, send smarter reminders, and get more reviews. Starts at $1,500.",
 };
 
 const faqItems: FaqItem[] = [
