@@ -4,9 +4,9 @@ import Link from "next/link";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "AI Audit Cost: What You Get for $1,500",
+  title: "Is an AI Audit Worth It for Your Business?",
   description:
-    "Wondering if an AI audit is worth $1,500 for your business? See the real math and who gets clear ROI from day one.",
+    "Here is what a $1,500 AI audit actually delivers, who gets clear ROI from day one, and when it is not the right fit.",
 };
 
 const articleSchema = {
