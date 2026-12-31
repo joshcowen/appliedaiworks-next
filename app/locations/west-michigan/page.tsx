@@ -9,9 +9,9 @@ export const metadata: Metadata = {
   // optimizing both pages for the same keyword.
   // Avoid "&" here: it renders as "&amp;" and audit tools count the raw HTML,
   // which silently adds 4 characters and pushes the title back out of range.
-  title: "Applied AI Consulting Michigan | West Michigan Region",
+  title: "AI Consulting West Michigan | Applied AI Works",
   description:
-    "Applied AI Works brings practical AI consulting to West Michigan trades and service businesses. Cut busywork, save time. Based in Holland, MI.",
+    "Applied AI Works helps West Michigan trades and service businesses cut busywork and save hours each week. Based in Holland, MI. $300/hr, no fluff.",
 };
 
 const industries = [
