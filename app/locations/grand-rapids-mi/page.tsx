@@ -4,9 +4,9 @@ import StatCounter from "@/components/StatCounter";
 import BreadcrumbSchema from "@/components/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "AI Consultant Grand Rapids MI | Applied AI Works",
+  title: "AI Consultant West Michigan | Applied AI Works",
   description:
-    "Grand Rapids trades and service businesses hire Applied AI Works for practical AI consulting. No fluff, real results. Start with a $1,500 AI Audit.",
+    "Applied AI Works helps Grand Rapids trades and service businesses use AI to save time and win more work. Start with a $1,500 AI Audit.",
 };
 
 const industries = [
